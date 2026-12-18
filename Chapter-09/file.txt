@@ -1,0 +1,3 @@
+Hello Omkar!
+Welcome to Python.
+Learning file handling.
